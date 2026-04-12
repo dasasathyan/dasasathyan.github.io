@@ -2,7 +2,7 @@
 layout: post
 title: "References to Sanathana Dharma in Tamil Literature"
 date: 2023-09-11
-permalink: "/history/sanathana-dharma-in-tamil-literature"
+permalink: "/sanathana-dharma/sanathana-dharma-in-tamil-literature"
 ---
 
 Amidst the ongoing debate surrounding the preservation of Sanathana Dharma and the classification of Tamils as non-Sanathanis, it's important to emphasize that Sanathana Dharma is deeply rooted in the Vedas, Velvis(Yajnas) Puranas, and Itihasas. 

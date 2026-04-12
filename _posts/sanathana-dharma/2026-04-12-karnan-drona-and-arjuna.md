@@ -2,7 +2,7 @@
 layout: post
 title: Was Karnan Refused Education, and Was He Really Equal to Arjuna?
 date: 2026-04-12
-permalink: "/history/karnan-drona-and-arjuna"
+permalink: "/sanathana-dharma/karnan-drona-and-arjuna"
 ---
 
 Whenever Karnan is discussed, two questions are always raised. Was Guru Dronacharya wrong in refusing to teach him? And was Karnan really a warrior equal to Arjuna? I want to look at both questions in simple English, based on what is described in Vyasa Mahabharatham and what I have heard in upanyasams.
