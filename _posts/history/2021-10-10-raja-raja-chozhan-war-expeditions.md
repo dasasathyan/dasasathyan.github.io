@@ -11,7 +11,7 @@ His first military expedition started in Kaandhalur Saalai, today's Valiyasa nea
 
 <!--more-->
 
-<img src="{{ site.url }}/assets/rrc_and_koil.jpg" alt="rrc_and_koil" class="inline" height=500/>
+<img src="{{ '/assets/rrc_and_koil.jpg' | relative_url }}" alt="rrc_and_koil" class="inline" height=500/>
 
 After conquering the parts of Cheras & Pandyas he went across the sea to conquer today's Lanka. It was then ruled by Mahindan V. The preceding Chozha kings always conquered the north of Lanka. It was Raja Raja Chozhan who conquered the entire Lanka. To celebrate the victory of conquering Lanka, he went on to build a temple in Pollanaru which is today's Polonnaruwa. These temples are still being maintained even after many years.
 

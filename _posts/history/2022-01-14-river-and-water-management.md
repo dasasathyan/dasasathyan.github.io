@@ -15,7 +15,7 @@ He also established Kumizhi Thoombu floodgate (Roughly termed as Bubble Pillar f
 
 He has also carved his names on those pillars so that people treat those pillars with the same respect as the king himself.
 
-<img src="{{ site.url }}/assets/madhagu.jpg" alt="hultzsch" class="inline" height=500/>
+<img src="{{ '/assets/madhagu.jpg' | relative_url }}" alt="hultzsch" class="inline" height=500/>
 
 He was also named as Siva Paadha Sekaran (Feet of Lord Siva at my head). He says that he keeps the feet of people who preserve such lakes and Kumizhu Thoombu at his head. The head where the feet of Lord Siva are kept. Such was the importance given by him for people's welfare.
 

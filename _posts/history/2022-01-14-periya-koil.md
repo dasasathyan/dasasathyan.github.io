@@ -18,13 +18,13 @@ information about Raja Raja Chozhan. One inscription reads:
 
 Raja Raja Chozhan considered that the temple was not just his own achievement, but the achievement of each and every living organism who were involved in constructing the temple. Hence he said "We Constructed this temple Raja Rajeshwaram"
 
-<img src="{{ site.url }}/assets/hultzsch.jpg" alt="hultzsch" class="inline" height=500/>
+<img src="{{ '/assets/hultzsch.jpg' | relative_url }}" alt="hultzsch" class="inline" height=500/>
 
 But why is it a wonder in terms of construction?
 
 1. The shrine tower (Gopuram) where Lord Shiva is worshiped is a shallow structure. The top of the Gopuram is visible from the Shiva Lingam.
 
-    <img src="{{ site.url }}/assets/shallow_gopuram.jpg" alt="shallow_gopuram" class="inline" height=500/>
+    <img src="{{ '/assets/shallow_gopuram.jpg' | relative_url }}" alt="shallow_gopuram" class="inline" height=500/>
 
 1. The outer wall of the tower is constructed using rocks and these rocks are placed on top of each other without any bonding material such as cement using inter-locking mechanism. It is not even possible to insert a single sheet of paper between these rocks. And it is still standing strong, even after 1,000 years of facing a few invasions, 6 earthquakes and a few other natural disasters.
 
@@ -50,7 +50,7 @@ But why is it a wonder in terms of construction?
 
 11. He is the only king who said that everyone is equal from the chief engineer till the ground level worker.
 
-<img src="{{ site.url }}/assets/big_temple.jpg" alt="big_temple" class="inline" height=500/>
+<img src="{{ '/assets/big_temple.jpg' | relative_url }}" alt="big_temple" class="inline" height=500/>
 
 There are a lot of myths about this shrine that are completely false. They are
 

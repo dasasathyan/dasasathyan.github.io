@@ -9,7 +9,7 @@ Though he was on continuous war expeditions, on the other hand, he made sure of 
 
 <!--more-->
 
-<img src="{{ site.url }}/assets/rrc.jpg" alt="rrc" class="inline" height=500/>
+<img src="{{ '/assets/rrc.jpg' | relative_url }}" alt="rrc" class="inline" height=500/>
 
 For ease of governance, the entire Chozha kingdom was divided into 9 territorial divisions called Mandalam. They are 
 
