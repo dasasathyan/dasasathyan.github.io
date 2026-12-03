@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://javadas.com/sitemap.xml

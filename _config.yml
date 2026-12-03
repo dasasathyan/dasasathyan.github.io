@@ -9,7 +9,7 @@ permalink:        pretty
 title:            Dasa Sathyan @ javadas
 tagline:          Some random blogger
 description:      'Full stack Developer with a DevOps flavour, Historyphile, Backpacker and a lot more. '
-# url:              https://dasasathyan.github.io/personal-blog/
+url:              https://javadas.com
 base_url:         /
 
 # About/contact
@@ -32,6 +32,8 @@ plugins:
   - jekyll-gist
   - redcarpet
   - jekyll-relative-links
+  - jekyll-sitemap
+  - jekyll-seo-tag
 
 relative_links:
   enabled:     true
