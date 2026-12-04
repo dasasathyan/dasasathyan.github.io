@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dasasathyan.github.io/sitemap.xml
+Sitemap: https://javadas.dev/sitemap.xml
