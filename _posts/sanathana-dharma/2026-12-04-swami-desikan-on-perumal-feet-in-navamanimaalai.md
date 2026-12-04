@@ -21,7 +21,7 @@ A few verses in it are written with just a single letter.
 
 But he wrote a lot in Tamil too, and the Tamil is just as sweet. Here I want to look at the first paasuram of Navamanimaalai.
 
-<img src="{{ '/assets/swamin-desigan.jpg' | relative_url }}" alt="Swami Desikan" class="inline" height=500/>
+<img src="{{ '/assets/swamin-desikan.jpg' | relative_url }}" alt="Swami Desikan" class="inline" height=500/>
 
 ## How Navamanimaalai came about
 
