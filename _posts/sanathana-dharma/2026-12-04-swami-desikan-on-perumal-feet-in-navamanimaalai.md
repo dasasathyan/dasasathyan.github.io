@@ -23,6 +23,8 @@ But he wrote a lot in Tamil too, and the Tamil is just as sweet. Here I want to 
 
 <img src="{{ '/assets/swamin-desikan.jpg' | relative_url }}" alt="Swami Desikan" class="inline" height=500/>
 
+*Swami Desikan, photographed during the Brahmothsavam at Thiruvaheendhirapuram in the month of Purattasi.*
+
 ## How Navamanimaalai came about
 
 Swami Desikan was living in Thiruvaheendhirapuram in his twenties. One day he felt a strong wish to see Lord Varadarajan at Kanchi. He took leave of Lord Devanathan and started his journey. He stopped for the night on the banks of the Pennai river.
