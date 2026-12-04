@@ -83,6 +83,28 @@ html {
   font-size: 2.25rem;
 }
 
+.sidebar-about img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+@media (min-width: 48em) {
+  /* Keep the whole photo visible; let the sidebar scroll when the window is short */
+  .sidebar-about img {
+    max-height: 30vh;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+  .sidebar {
+    overflow-y: auto;
+  }
+  .sidebar .sidebar-sticky {
+    position: static;
+  }
+}
+
 /* Sidebar nav */
 .sidebar-nav {
   margin-bottom: 1rem;
